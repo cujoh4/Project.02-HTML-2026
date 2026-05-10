@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Josua Ramaino</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="navbar-logo">Josua<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="page-header">
+    <p class="page-header-label">Koleksi Visual</p>
+    <h1>Gallery Foto</h1>
+  </div>
+
+  <section class="section">
+    <div class="gallery-grid">
+
+      <div class="gallery-item reveal">
+
+        <img src="images/foto1.jpeg"
+             onerror="this.src='https://placehold.co/400x500/4A7C4A/FDFAF4?text=Foto+1'"
+             alt="Mahasiswa - Josua Ramaino">
+        <div class="gallery-overlay">
+        </div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-1">
+        <img src="images/foto2.jpeg"
+             onerror="this.src='https://placehold.co/400x600/3D2B1F/FDFAF4?text=Foto+2'"
+             alt="Gunung Lokon">
+        <div class="gallery-overlay">
+        </div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-2">
+        <img src="images/foto3.jpg"
+             onerror="this.src='https://placehold.co/400x450/C8831A/FDFAF4?text=Foto+3'"
+             alt="Gedung Universitas Sam Ratulangi">
+        <div class="gallery-overlay">
+        </div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="images/foto4.jpeg"
+             onerror="this.src='https://placehold.co/400x550/2D4A2D/FDFAF4?text=Foto+4'"
+             alt="Foto 4">
+        <div class="gallery-overlay">
+        </div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-1">
+        <img src="images/foto5.jpeg"
+             onerror="this.src='https://placehold.co/400x400/6B4226/FDFAF4?text=Foto+5'"
+             alt="Foto 5">
+        <div class="gallery-overlay">
+        </div>
+      </div>
+
+      <div class="gallery-item reveal reveal-delay-2">
+        <img src="images/foto6.jpeg"
+             onerror="this.src='https://placehold.co/400x480/7AAE6E/FDFAF4?text=Foto+6'"
+             alt="Foto 6">
+        <div class="gallery-overlay">
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Foto diperbesar">
+    <button class="lightbox-close" aria-label="Tutup">✕</button>
+    <img src="" alt="">
+  </div>
+
+
+
+  <script src="main.js"></script>
+</body>
+</html>
